@@ -1,7 +1,9 @@
 # SWRO — System Wsparcia Recyklingu Odpadów
 
 SWRO to projekt demonstracyjny wspierający segregację odpadów: aplikacja mobilna (Flutter) komunikuje się z zestawem mikroserwisów (FastAPI) przez API Gateway. System wykonuje klasyfikację odpadu ze zdjęcia, zapisuje historię skanów, udostępnia zasady segregacji i materiały edukacyjne oraz generuje statystyki i raporty. Dodatkowo zawiera EkoAsystenta (RAG) opartego o lokalny LLM (Ollama).
+## ▶️ Demo (YouTube)
 
+[Obejrzyj demo na YouTube](https://youtu.be/_pbpT7KY2jw)
 ## Funkcje
 
 - Klasyfikacja odpadu ze zdjęcia (ML) + zapis wyniku do bazy
